@@ -1,0 +1,12 @@
+<Solution>
+  <Configurations>
+    <Platform Name="Any CPU" />
+    <Platform Name="x64" />
+  </Configurations>
+  <Folder Name="/Solution Items/">
+    <File Path="../../../Downloads/image_986ee713 (1).ico" />
+  </Folder>
+  <Project Path="BMS_Game_Repacker/BMS_Game_Repacker.csproj" Id="dc452fca-9bef-4f7a-adef-fdf181252053">
+    <Platform Solution="*|x64" Project="x64" />
+  </Project>
+</Solution>
