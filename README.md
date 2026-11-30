@@ -35,14 +35,13 @@ Unlike legacy repacking tools that rely on outdated 32-bit architectures (such a
 * **🧠 Smart Game Scanner & Auto-Configuration:**
   Automatically analyzes the selected game folder, detects internal compression signatures and media files, and configures the optimal precompressor, deduplication block size, and compression settings out-of-the-box.
 * **🔄 Multi-Version Oodle Auto-Detection & Fallback:**
-  Automatically scans the game directory for `oo2core_*.dll` libraries, identifies the appropriate Oodle algorithm (`Kraken`, `Mermaid`, `Selkie`, `Leviathan`), and injects the matching DLL into XTool—with a built-in `oo2core_9_win64.dll` fallback if needed.
+  Automatically scans the game directory for `oo2core_*.dll` libraries, identifies the appropriate Oodle algorithm (`Kraken`, `Mermaid`, `Selkie`, `Leviathan`), and injects the matching DLL into XTool—with a built-in `.dll` fallback if needed.
 * **⚡ Pure 64-Bit High-Ratio Compression Pipeline:**
   Seamlessly orchestrates industry-standard 64-bit tools via memory streaming:
   * **Precompressors:** `XTool` (Oodle / Zlib) & `pZlib v3`
   * **Deduplicator:** `SREP64` (SuperREP)
   * **Final Compressors:** `7za (LZMA2)`, `Zstandard (zstd)`, `Brotli`, and `Lizard`
-* **🎬 Optional Video Shrinking:**
-  Built-in integration with `RAD Video Tools` (`.bik` / `.bk2`) and `FFmpeg` (`.mp4` / `.mkv` / `.webm`) to optionally reduce video sizes before packing.
+* **🎬 Optional Video Shrinking:`) to optionally reduce video sizes before packing.
 * **💿 Automated Inno Setup Installer & Integrity Verification:**
   Automatically compiles a branded, standalone `Setup.exe` with custom cover art support and bundles **SharpSFV (SHA-256)** to verify every extracted file (`OK / BAD / MISSING`) post-installation.
 * **🛠️ Full Process Control & Real-Time Raw Logs:**
@@ -88,14 +87,12 @@ Unlike legacy repacking tools that rely on outdated 32-bit architectures (such a
 * **🧠 الفاحص الذكي والضبط التلقائي (Smart Game Scanner):**
   يقوم بتحليل مجلد اللعبة تلقائياً فور اختياره، واكتشاف نوع الضغط الداخلي وملفات الوسائط، ثم يضبط أفضل إعدادات للمعالج المسبق وحجم كتل البيانات والضغط النهائي دون تدخل منك.
 * **🔄 الاكتشاف التلقائي لمكتبات Oodle والنسخة الاحتياطية:**
-  يبحث تلقائياً داخل مجلد اللعبة عن مكتبات `oo2core_*.dll`، ويحدد خوارزمية Oodle المناسبة (`Kraken`، `Mermaid`، `Selkie`، `Leviathan`)، وينسخ المكتبة المتوافقة إلى `XTool`—مع توفير مكتبة احتياطية مدمجة (`oo2core_9_win64.dll`) عند الحاجة.
-* **⚡ منظومة ضغط 64-بت متكاملة عالية الكفاءة:**
-  يربط بين أقوى محركات الضغط القياسية بسلاسة عبر تدفق الذاكرة:
+  يبحث تلقائياً داخل مجلد اللعبة عن مكتبات `oo2core_*.dll`، ويحدد خوارزمية Oodle المناسبة (`Kraken`، `Mermaid`، `Selkie`، `Leviathan`)، وينسخ المكتبة المتوافقة إلى `XTool`—مع توفير مكتبة احتياطية 
   * **المعالجات المسبقة (Precompressors):** `XTool` (Oodle / Zlib) و `pZlib v3`
   * **إزالة التكرار (Deduplicator):** `SREP64` (SuperREP)
   * **الضغط النهائي (Final Compressors):** `7za (LZMA2)`، `Zstandard (zstd)`، `Brotli`، و `Lizard`
 * **🎬 تقليص حجم الفيديوهات (اختياري):**
-  دمج مدمج مع أدوات `RAD Video Tools` (لصيغ `.bik` و `.bk2`) و `FFmpeg` (لصيغ `.mp4` و `.mkv` و `.webm`) لتقليل حجم المقاطع السينمائية قبل الضغط.
+  دمج حجم المقاطع السينمائية قبل الضغط.
 * **💿 بناء المثبت التلقائي والتحقق من سلامة الملفات:**
   ينشئ ملف تثبيت مستقل (`Setup.exe`) عبر **Inno Setup** مع دعم إضافة صورة غلاف مخصصة، ويدمج أداة **SharpSFV (SHA-256)** للتحقق التلقائي من سلامة كل ملف بعد التثبيت (`OK / BAD / MISSING`).
 * **🛠️ تحكم كامل وسجل عمليات حي (Real-Time Raw Logs):**
